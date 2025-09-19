@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmazonGatesTek Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100">
+
+   <!-- Header Section -->
+<header>
+    <!-- Top Navigation -->
+    <div class="top-nav flex flex-wrap items-center bg-[#131921] text-white p-2 md:p-1">
+        <!-- Logo -->
+        <div class="logo flex items-center p-1 pr-2 nav-link-border flex-shrink-0">
+            <a href="#">
+                <img class="h-8 w-auto" src="https://pngimg.com/uploads/amazon/amazon_PNG11.png" alt="NaijaShop Logo">
+            </a>
+        </div>
+
+        <!-- Deliver to -->
+        <div class="deliver hidden sm:flex items-center p-2 nav-link-border flex-shrink-0">
+            <i class="fas fa-map-marker-alt mr-1"></i>
+            <div>
+                <p class="text-xs text-gray-300">Deliver to</p>
+                <p class="text-sm font-bold">Lagos 100001</p>
+            </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-bar flex-grow flex items-center mx-2 search-focus rounded-lg min-w-[200px]">
+            <div class="category bg-gray-200 text-gray-700 text-xs p-3 rounded-l-md hover:bg-gray-300 cursor-pointer flex items-center justify-center h-10">
+                <span>All</span>
+                <i class="fas fa-caret-down ml-1"></i>
+            </div>
+            <input class="w-full h-10 p-2 text-black text-sm md:text-base outline-none" type="text" placeholder="Search NaijaShop for phones, fashion, electronics...">
+            <div class="ai-icon bg-gray-200 p-3 h-10 flex items-center justify-center">
+                <i class="fa-solid fa-wand-magic-sparkles text-orange-500"></i>
+            </div>
+            <div class="search-btn bg-[#FEBD69] hover:bg-[#F3A847] p-3 rounded-r-md cursor-pointer h-10 flex items-center justify-center">
+                <i class="fas fa-search text-black"></i>
+            </div>
+        </div>
+
+        <!-- Right Links -->
+        <div class="right-links flex flex-wrap items-center text-xs space-x-1 mt-2 md:mt-0">
+            <div class="p-2 nav-link-border text-center">
+                <p>Hello, sign in</p>
+                <p class="font-bold text-sm">Account & Lists <i class="fas fa-caret-down"></i></p>
+            </div>
+            <div class="p-2 nav-link-border text-center">
+                <p>Returns</p>
+                <p class="font-bold text-sm">& Orders</p>
+            </div>
+            <div class="flex items-center p-2 nav-link-border">
+                <i class="fas fa-shopping-cart text-2xl"></i>
+                <p class="font-bold text-sm mt-1 ml-1">Cart</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav flex flex-wrap items-center bg-[#232F3E] text-white text-sm p-2 space-x-2 md:space-x-4">
+        <a href="#" class="flex items-center font-bold p-1 nav-link-border"><i class="fas fa-bars mr-1"></i> All Categories</a>
+        <a href="#" class="p-1 nav-link-border">Fresh Foods</a>
+        <a href="#" class="p-1 nav-link-border">NaijaTV</a>
+        <a href="#" class="p-1 nav-link-border">Sell on NaijaShop</a>
+        <a href="#" class="p-1 nav-link-border">Best Sellers</a>
+        <a href="#" class="p-1 nav-link-border hidden sm:inline-block">Phones & Tablets</a>
+        <a href="#" class="p-1 nav-link-border hidden sm:inline-block">Deals of the Day</a>
+        <a href="#" class="p-1 nav-link-border hidden lg:inline-block">Electronics</a>
+        <a href="#" class="p-1 nav-link-border hidden lg:inline-block">NaijaPrime</a>
+        <a href="#" class="p-1 nav-link-border hidden lg:inline-block">Gift Ideas</a>
+    </div>
+</header>
+
+
+    <!-- Main Content -->
+    <main class="max-w-screen-2xl mx-auto">
+        <!-- Hero Section -->
+        <section class="relative">
+             <div class="slider-container h-[250px] sm:h-[400px] lg:h-[600px]">
+                <div class="slide active">
+                    <img src="https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2022/11/Amazon-South.png" alt="Hero Image 1">
+                </div>
+                <div class="slide">
+                    <img src="https://media.cybernews.com/images/featured-big/2023/01/Amazon_appstore.jpeg" alt="Hero Image 2">
+                </div>
+                <div class="slide">
+                    <img src="https://i.pcmag.com/imagery/articles/02wlcVpc1T6Gm5xGfGN7Px5-10.fit_lim.size_1600x900.v1720618340.jpg" alt="Hero Image 3">
+                </div>
+                <button class="slider-btn prev" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="slider-btn next" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            <div class="absolute inset-x-0 bottom-0 h-32 sm:h-64 bg-gradient-to-t from-gray-100 to-transparent"></div>
+        </section>
+
+      <!-- Product Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-6 -mt-20 sm:-mt-32 md:-mt-48 lg:-mt-80 relative z-10 font-sans">
+
+    <!-- Product Card 1: Prime -->
+    <div class="bg-gradient-to-b from-[#EDEDED] to-white p-5 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+        <h2 class="text-2xl font-medium mb-3 text-gray-800">Experience the best of Amazon</h2>
+        <img src="https://m.media-amazon.com/images/I/31W9hs7w0JL._AC_UY218_.png" alt="Amazon Prime" class="w-full h-auto object-cover rounded-lg shadow-sm">
+        <a href="#" class="text-[#FF9900] hover:text-[#FFA500] mt-4 inline-block font-medium">Join Prime now</a>
+    </div>
+
+    <!-- Product Card 2 -->
+    <div class="bg-gradient-to-b from-[#F7F7F7] to-white p-5 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+        <h2 class="text-2xl font-medium mb-3 text-gray-800">Up to 60% off | Styles for women</h2>
+        <div class="grid grid-cols-2 gap-4">
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img22/Fashion/Gateway/BAU/BTF-Refresh/May/PC_WF/WF1-186-116._SY116_CB636048992_.jpg" class="h-24 w-full object-cover rounded-md shadow-sm">
+                <p class="text-xs mt-1 text-gray-700">Women's Clothing</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img22/Fashion/Gateway/BAU/BTF-Refresh/May/PC_WF/WF2-186-116._SY116_CB636048992_.jpg" class="h-24 w-full object-cover rounded-md shadow-sm">
+                <p class="text-xs mt-1 text-gray-700">Footwear & Handbags</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img22/Fashion/Gateway/BAU/BTF-Refresh/May/PC_WF/WF4-186-116._SY116_CB636048992_.jpg" class="h-24 w-full object-cover rounded-md shadow-sm">
+                <p class="text-xs mt-1 text-gray-700">Watches</p>
+            </div>
+            <div>
+                <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img22/Fashion/Gateway/BAU/BTF-Refresh/May/PC_WF/WF3-186-116._SY116_CB636048992_.jpg" class="h-24 w-full object-cover rounded-md shadow-sm">
+                <p class="text-xs mt-1 text-gray-700">Fashion Jewellery</p>
+            </div>
+        </div>
+        <a href="#" class="text-[#FF9900] hover:text-[#FFA500] mt-4 inline-block font-medium">See all offers</a>
+    </div>
+
+    <!-- Product Card 3 -->
+    <div class="bg-gradient-to-b from-[#EFEFEF] to-white p-5 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+        <h2 class="text-2xl font-medium mb-3 text-gray-800">Appliances for your home</h2>
+        <img src="https://m.media-amazon.com/images/I/71ao5tgRCGL._AC_SY200_.jpg" class="w-full h-auto object-cover rounded-lg shadow-sm">
+        <a href="#" class="text-[#FF9900] hover:text-[#FFA500] mt-4 inline-block font-medium">Explore all</a>
+    </div>
+
+    <!-- Sign in card -->
+    <div class="flex flex-col space-y-4">
+        <div class="bg-gradient-to-b from-[#FFF8E1] to-white p-5 rounded-xl shadow-lg text-center transform hover:scale-105 transition duration-300">
+            <h2 class="text-2xl font-medium text-gray-800">Sign in for your best experience</h2>
+            <button class="bg-[#FF9900] hover:bg-[#FFA500] w-full p-3 rounded-lg mt-4 font-medium text-white">Sign in securely</button>
+        </div>
+        <div class="bg-gradient-to-b from-[#F0F0F0] to-white p-5 rounded-xl shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+            <img src="https://m.media-amazon.com/images/I/71FXHAM+jWL._AC_UY218_.jpg" class="w-full h-auto rounded-lg shadow-sm">
+        </div>
+    </div>
+
+</section>
+
+
+       <!-- Product Carousel: Today's Deals -->
+<section class="bg-gradient-to-r from-green-50 via-white to-blue-50 p-6 m-6 rounded-xl shadow-lg">
+    <h2 class="text-xl font-bold mb-2 text-gray-800">
+        Today's Deals 
+        <a href="#" class="text-sm text-green-700 hover:underline ml-4">See all deals</a>
+    </h2>
+    <div class="flex items-center overflow-x-auto product-carousel pb-4">
+        <div class="flex space-x-6">
+            <!-- Product Items -->
+            <div class="flex-shrink-0 w-48 text-left">
+                <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                    <img src="https://m.media-amazon.com/images/I/71nUHQam5RL._AC_UY218_.jpg" class="h-32 mx-auto">
+                </div>
+                <p class="mt-2 text-sm truncate text-gray-700">Best seller in Computers & Accessories</p>
+                <p class="text-red-600 font-bold mt-1 text-xs bg-red-100 px-2 py-1 rounded inline-block">Up to 50% off</p>
+            </div>
+
+            <div class="flex-shrink-0 w-48 text-left">
+                <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                    <img src="https://m.media-amazon.com/images/I/315vs3rLEZL._AC_SY200_.jpg" class="h-32 mx-auto">
+                </div>
+                <p class="mt-2 text-sm truncate text-gray-700">HP Laptop 15s, 11th Gen</p>
+                <p class="text-red-600 font-bold mt-1 text-xs bg-red-100 px-2 py-1 rounded inline-block">Deal of the Day</p>
+            </div>
+
+            <div class="flex-shrink-0 w-48 text-left">
+                <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                    <img src="https://m.media-amazon.com/images/I/616wnQmPQ-L._AC_UY218_.jpg" class="h-32 mx-auto">
+                </div>
+                <p class="mt-2 text-sm truncate text-gray-700">Best Deals on OnePlus Nord 4 5G</p>
+                <p class="text-red-600 font-bold mt-1 text-xs bg-red-100 px-2 py-1 rounded inline-block">Save up to 20%</p>
+            </div>
+
+            <div class="flex-shrink-0 w-48 text-left">
+                <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                    <img src="https://m.media-amazon.com/images/I/61-XNG5lPBL._AC_UY218_.jpg" class="h-32 mx-auto">
+                </div>
+                <p class="mt-2 text-sm truncate text-gray-700">Blockbuster deals on boAt Headphones</p>
+                <p class="text-red-600 font-bold mt-1 text-xs bg-red-100 px-2 py-1 rounded inline-block">Up to 70% off</p>
+            </div>
+
+            <div class="flex-shrink-0 w-48 text-left">
+                <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                    <img src="https://m.media-amazon.com/images/I/61Z-M7aDd2L._AC_UL320_.jpg" class="h-32 mx-auto">
+                </div>
+                <p class="mt-2 text-sm truncate text-gray-700">Branded Suitcase, Backpacks & more</p>
+                <p class="text-red-600 font-bold mt-1 text-xs bg-red-100 px-2 py-1 rounded inline-block">Min. 60% off</p>
+            </div>
+
+            <div class="flex-shrink-0 w-48 text-left">
+                <div class="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition">
+                    <img src="https://m.media-amazon.com/images/I/71UnjM6ErlL._AC_UL320_.jpg" class="h-32 mx-auto">
+                </div>
+                <p class="mt-2 text-sm truncate text-gray-700">Men's & Women's Fashion</p>
+                <p class="text-red-600 font-bold mt-1 text-xs bg-red-100 px-2 py-1 rounded inline-block">Starting ₦9,500</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+       <!-- Product Carousel: Sustainable Finds -->
+<section class="bg-gradient-to-r from-yellow-50 via-white to-orange-50 p-6 m-6 rounded-xl shadow-lg">
+    <h2 class="text-xl font-bold mb-2 text-gray-800">🌍 Eco-Friendly & Sustainable Picks</h2>
+    <div class="flex items-center overflow-x-auto product-carousel pb-4">
+        <div class="flex space-x-6">
+            <!-- Product Items -->
+            <div class="flex-shrink-0 w-40"><img src="https://images-eu.ssl-images-amazon.com/images/I/31E4WCkI6tL._AC_UL165_SR165,165_.jpg" class="w-full h-auto rounded-lg shadow-sm hover:shadow-md"></div>
+            <div class="flex-shrink-0 w-40"><img src="https://images-eu.ssl-images-amazon.com/images/I/71Ddd8BsFjL._AC_UL165_SR165,165_.jpg" class="w-full h-auto rounded-lg shadow-sm hover:shadow-md"></div>
+            <div class="flex-shrink-0 w-40"><img src="https://m.media-amazon.com/images/I/71DiuntB4aL._AC_SY200_.jpg" class="w-full h-auto rounded-lg shadow-sm hover:shadow-md"></div>
+            <div class="flex-shrink-0 w-40"><img src="https://images-eu.ssl-images-amazon.com/images/I/71k6eOu04uL._AC_UL165_SR165,165_.jpg" class="w-full h-auto rounded-lg shadow-sm hover:shadow-md"></div>
+            <div class="flex-shrink-0 w-40"><img src="https://images-eu.ssl-images-amazon.com/images/I/61qJt25FguL._AC_UL165_SR165,165_.jpg" class="w-full h-auto rounded-lg shadow-sm hover:shadow-md"></div>
+            <div class="flex-shrink-0 w-40"><img src="https://images-eu.ssl-images-amazon.com/images/I/61iMtujTnBL._AC_UL165_SR165,165_.jpg" class="w-full h-auto rounded-lg shadow-sm hover:shadow-md"></div>
+            <div class="flex-shrink-0 w-40"><img src="https://m.media-amazon.com/images/I/51j50ZNtqdL._AC_SY200_.jpg" class="w-full h-auto rounded-lg shadow-sm hover:shadow-md"></div>
+        </div>
+    </div>
+</section>
+
+<!-- New Section: Electronics Hub -->
+<section class="electronics-hub bg-gradient-to-r from-blue-50 via-white to-indigo-50 p-6 m-6 rounded-xl shadow-lg">
+    <h2 class="text-xl font-bold mb-4 text-gray-800 text-center">⚡ Hot Electronics Deals in Nigeria</h2>
+    <div class="product-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 justify-center">
+        <div class="flex-shrink-0 flex justify-center"><a href="#"><img src="https://m.media-amazon.com/images/I/61dD-ZZV-nL._AC_UL200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+        <div class="flex-shrink-0 flex justify-center"><a href="#"><img src="https://m.media-amazon.com/images/I/31VjlrbE3bL._AC_SY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+        <div class="flex-shrink-0 flex justify-center"><a href="#"><img src="https://m.media-amazon.com/images/I/61qlK8MUyiL._AC_UL200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+        <div class="flex-shrink-0 flex justify-center"><a href="#"><img src="https://m.media-amazon.com/images/I/71CxgCKczdL._AC_UL200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+        <div class="flex-shrink-0 flex justify-center"><a href="#"><img src="https://m.media-amazon.com/images/I/61DKsFLBjWL._AC_UL200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+    </div>
+</section>
+
+
+<!-- New Section: Inspired by your browsing history -->
+<section class="bg-gradient-to-r from-green-50 via-white to-emerald-50 p-6 m-6 rounded-xl shadow-lg">
+    <h2 class="text-xl font-bold mb-2 text-gray-800">🔥 Inspired by Your Recent Searches</h2>
+    <div class="flex items-center overflow-x-auto product-carousel pb-4">
+        <div class="flex space-x-6">
+            <div class="flex-shrink-0 w-48 text-left">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/716CRTrQzgL._AC_UY320_.jpg" class="h-40 mx-auto rounded-lg shadow-sm hover:shadow-md"></a>
+                <p class="mt-2 text-sm text-blue-600 hover:underline">boAt Airdopes 141</p>
+                <p class="text-yellow-500 mt-1">★★★★☆ <span class="text-gray-600">(1,234)</span></p>
+                <p class="font-bold">₦9,800</p>
+            </div>
+            <div class="flex-shrink-0 w-48 text-left">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/719C6bJv8jL._AC_UL320_.jpg" class="h-40 mx-auto rounded-lg shadow-sm hover:shadow-md"></a>
+                <p class="mt-2 text-sm text-blue-600 hover:underline">Lenovo IdeaPad Slim 3</p>
+                <p class="text-yellow-500 mt-1">★★★★☆ <span class="text-gray-600">(456)</span></p>
+                <p class="font-bold">₦420,000</p>
+            </div>
+            <div class="flex-shrink-0 w-48 text-left">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/61amb0CfMGL._AC_UY320_.jpg" class="h-40 mx-auto rounded-lg shadow-sm hover:shadow-md"></a>
+                <p class="mt-2 text-sm text-blue-600 hover:underline">OnePlus 11R 5G</p>
+                <p class="text-yellow-500 mt-1">★★★★★ <span class="text-gray-600">(8,910)</span></p>
+                <p class="font-bold">₦385,000</p>
+            </div>
+            <div class="flex-shrink-0 w-48 text-left">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/51Y5q+QPCRL._AC_UY320_.jpg" class="h-40 mx-auto rounded-lg shadow-sm hover:shadow-md"></a>
+                <p class="mt-2 text-sm text-blue-600 hover:underline">The Psychology of Money</p>
+                <p class="text-yellow-500 mt-1">★★★★★ <span class="text-gray-600">(50,321)</span></p>
+                <p class="font-bold">₦5,000</p>
+            </div>
+            <div class="flex-shrink-0 w-48 text-left">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/71oXoIMlfTL._AC_UY320_.jpg" class="h-40 mx-auto rounded-lg shadow-sm hover:shadow-md"></a>
+                <p class="mt-2 text-sm text-blue-600 hover:underline">MI 4K Smart TV</p>
+                <p class="text-yellow-500 mt-1">★★★★☆ <span class="text-gray-600">(3,210)</span></p>
+                <p class="font-bold">₦299,000</p>
+            </div>
+            <div class="flex-shrink-0 w-48 text-left">
+                <a href="#"><img src="https://m.media-amazon.com/images/I/71162EQnpKL._AC_UY320_.jpg" class="h-40 mx-auto rounded-lg shadow-sm hover:shadow-md"></a>
+                <p class="mt-2 text-sm text-blue-600 hover:underline">Samsung Galaxy Watch 6</p>
+                <p class="text-yellow-500 mt-1">★★★★☆ <span class="text-gray-600">(6,789)</span></p>
+                <p class="font-bold">₦149,000</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- New Section: Best Sellers in Books -->
+<section class="bg-gradient-to-r from-purple-50 via-white to-pink-50 p-6 m-6 rounded-xl shadow-lg">
+    <h2 class="text-xl font-bold mb-2 text-gray-800">📚 Nigeria’s Bestselling Books</h2>
+    <div class="flex items-center overflow-x-auto product-carousel pb-4">
+        <div class="flex space-x-4">
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/71sBtM3Yi5L._AC_SY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/81BE7eeKzAL._AC_SY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/715qi-cIbML._AC_UY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/81l3rZK4lnL._AC_UY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/71g2ednj0JL._AC_SY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/712K3sdLlRL._AC_UY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/61xivWmExiL._AC_UL200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+            <div class="flex-shrink-0 w-36"><a href="#"><img src="https://m.media-amazon.com/images/I/71TqdH9wTmL._AC_UY200_.jpg" class="rounded-lg shadow-sm hover:shadow-md"></a></div>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="border-t border-gray-300 py-8 my-8">
+  <div class="text-center space-y-3 animate-fadeIn">
+    <p class="text-sm text-gray-700">✨ See personalized recommendations just for you</p>
+    
+    <button 
+      class="bg-yellow-400 hover:bg-yellow-500 w-64 py-2 rounded-lg font-semibold text-sm shadow-md transform transition duration-300 hover:scale-105 hover:shadow-lg">
+      Sign in
+    </button>
+    
+    <p class="text-xs text-gray-600">
+      New customer? 
+      <a href="#" class="text-blue-600 hover:text-blue-800 underline transition duration-300">Start here</a>
+    </p>
+  </div>
+</div>
+
+<!-- Back to Top -->
+<div class="text-center p-4 bg-[#37475A] hover:bg-[#4A5C70] cursor-pointer transition-all duration-500 transform hover:scale-105" id="backToTopBtn">
+  <p class="text-white text-sm animate-bounce">⬆ Back to top</p>
+</div>
+
+        <footer>
+  <!-- Top Footer -->
+  <div class="bg-[#232F3E] text-white">
+    <div class="max-w-screen-xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 px-6 py-12">
+      
+      <!-- Column 1 -->
+      <div>
+        <h3 class="font-bold mb-4 text-lg">Get to Know Us</h3>
+        <ul class="text-sm space-y-2 text-gray-300">
+          <li><a href="#" class="hover:text-yellow-400 transition">About Us</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Careers</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Press Releases</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Amazon Science</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 2 -->
+      <div>
+        <h3 class="font-bold mb-4 text-lg">Connect with Us</h3>
+        <ul class="text-sm space-y-2 text-gray-300">
+          <li><a href="#" class="hover:text-yellow-400 transition">Facebook</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Twitter</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Instagram</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      <div>
+        <h3 class="font-bold mb-4 text-lg">Make Money with Us</h3>
+        <ul class="text-sm space-y-2 text-gray-300">
+          <li><a href="#" class="hover:text-yellow-400 transition">Sell on Amazon</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Sell under Amazon Accelerator</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Become an Affiliate</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Advertise Your Products</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4 -->
+      <div>
+        <h3 class="font-bold mb-4 text-lg">Let Us Help You</h3>
+        <ul class="text-sm space-y-2 text-gray-300">
+          <li><a href="#" class="hover:text-yellow-400 transition">COVID-19 and Amazon</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Your Account</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Returns Centre</a></li>
+          <li><a href="#" class="hover:text-yellow-400 transition">Help</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bottom Footer with Running Cart -->
+  <div class="bg-[#131921] text-gray-400 text-xs py-6 relative overflow-hidden">
+    <div class="max-w-screen-xl mx-auto text-center">
+      <!-- Animated cart -->
+      <div class="running-cart">
+        <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="Cart Icon" class="h-6 w-auto">
+      </div>
+      <img 
+        class="h-6 w-auto mx-auto mb-3 hover:scale-110 transition duration-300" 
+        src="https://pngimg.com/uploads/amazon/amazon_PNG11.png" 
+        alt="Amazon Logo">
+      <p id="copyright"></p>
+    </div>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
